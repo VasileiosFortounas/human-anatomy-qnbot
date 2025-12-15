@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Anatomy QNBOT</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <h1>Anatomy QNBOT</h1>
+        <div id="chat-window" class="chat-window">
+            <p class="bot-message">Hello! I am the Human Anatomy QNBOT. Ask me anything about bones, organs, or physiology!</p>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="e.g., How many bones are in the skull?">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>
